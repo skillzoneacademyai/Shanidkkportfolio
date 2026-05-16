@@ -59,7 +59,7 @@ export default function ParticleCursor() {
 
         const alpha = 1 - p.life / p.maxLife
         ctx.beginPath()
-        ctx.arc(p.x, p.y, p.size * alpha, 0, Math.PI * 2)
+        ctx.arc(p.x, p.y, Math.max(0, p.size * alpha), 0, Math.PI * 2)
         ctx.fillStyle = `rgba(78, 205, 196, ${alpha * 0.5})`
         ctx.fill()
       })
